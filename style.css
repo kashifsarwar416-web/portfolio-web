@@ -1,0 +1,319 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+html{
+    scroll-behavior: smooth;
+}
+
+.navbar {
+    position: fixed;
+    top: 0px;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.75);
+    z-index: 1000;
+    height: 60px;
+}
+
+.nav-container {
+    width: 100%;
+    margin: auto;
+    padding: 14px 10px;
+    line-height: 20px;
+}
+
+.logo {
+    display: inline-block;
+    font-size:19px;
+    font-weight: bold;
+    color: rgb(250, 195, 14);
+    width: 50%;
+    vertical-align: middle;
+    
+}
+
+.nav-links {
+    display: inline-block;
+    text-align: right;
+    width: 49%;
+    vertical-align: middle;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size:15px;
+    margin-left: 18px;
+    padding: 10px;
+}
+.nav-links a:hover{
+    color: #252524;
+    padding: 10px;
+  border-radius: 60px;
+  background-color: yellow;
+
+}
+/* hero */
+
+.hero {
+    height: 100vh;
+    background-image: url("https://www.freecodecamp.org/news/content/images/2022/09/jonatan-pie-3l3RwQdHRHg-unsplash.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    background-attachment: fixed;
+
+
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0,0,0.28);
+
+}
+
+.hero-inner {
+    position: relative;
+    top: 35%;
+    width: 85%;
+    margin: auto;
+}
+
+.hero-left {
+    display: inline-block;
+    width: 40%;
+    vertical-align: middle;
+    text-align: center;
+
+}
+
+.hero-left img {
+    width: 260px 10px;
+    height: 260px;
+    border-radius: 80px;
+    object-fit: cover;
+    border: 4px solid rgb(112, 183, 233);
+    box-shadow: 0px 14px 40px rgb(223, 223, 206);
+
+}
+
+.hero-right {
+    display: inline-block;
+    width: 40%;
+    vertical-align: middle;
+    color: white;
+    padding-left: 40px;
+}
+
+.hero-right h1 {
+    font-size: 48px;
+    margin-bottom: 6px;
+}
+
+.hero-right h2 {
+    font-size: 16px;
+    color: yellow;
+
+    margin-bottom: 16px;
+    
+}
+
+.hero-right p {
+    font-size: 16px;
+    max-width: 520px;
+    line-height: 1.8;
+    opacity: 0.8;
+}
+
+.service {
+    text-align: center;
+    padding-top: 50px;
+    padding-bottom: 40px;
+    padding-left: 10%;
+    padding-right: 10%;
+
+
+}
+
+.service h2{
+    background-color: rgb(255, 242, 2);
+    font-size: 40px;
+    width: 48%;
+    border-radius: 15px;
+    margin: auto;
+    color: rgb(255, 0, 0);
+    border: 1px solid rgb(253, 5, 5);
+    box-shadow: 0px 5px 40px rgb(255, 242, 3);
+}
+
+.service p {
+    margin-top: 30px!important;
+    color: #ff0000;
+    max-width: 750px;
+    margin: auto;
+    font-weight: bold;
+    font-size: 30px;
+    line-height: 50px;
+}
+
+.service-card {
+    display: inline-block;
+    width: 250px;
+    margin: 10px;
+    background-color: rgb(250, 255, 0);
+    border-radius: 20px;
+    border: 2px dashed rgb(255, 19, 7);
+    padding: 28px 22px;
+    height: 130px;
+    vertical-align: top;
+
+}
+
+.service-card h3 {
+    font-size: 19px;
+    color: aquamarine;
+
+
+}
+
+.service-card p {
+    font-size: 15px;
+    color: blue;
+}
+
+.section-sub {
+    margin-top: 20px !important;
+    color: red;
+}
+
+.service-card:hover {
+    box-shadow: 10px 10px 10px rgb(255, 0, 0);
+    cursor: pointer;
+}
+/* portfolio */
+
+.portfolio {
+    padding: 50px 10%;
+    text-align: center;
+    
+}
+.portfolio h1{
+    background-color: #ffe369;
+    font-size: 60px;
+    width: 40%;
+    padding: 10px;
+    border-radius: 15px;
+    margin: auto;
+    color: rgb(255, 0, 0);
+    border: 1px dotted rgb(253, 5, 5);
+    box-shadow: 0px 5px 40px rgb(255, 162, 0);
+}
+.portfolio-sub{
+    margin-top: 30px !important;
+    color: red;
+    max-width: 750px;
+    margin: auto;
+    font-weight: bold;
+    font-size: 30px;
+    line-height: 50px;
+}
+.portfolio-card{
+    vertical-align: top;
+    display: inline-block;
+    width: 300px;
+    margin: 16px;
+    border-radius: 20px;
+    border: 2px dashed rgb(255, 0, 0);
+    padding: 2px;
+  
+}
+.portfolio-img{
+    height: 170px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 20px;
+    position: relative;
+    overflow: hidden;
+}
+.p1{
+  background-image:url("https://cdn.shopify.com/s/files/1/0070/5901/3716/files/coding_background.jpg?v=1688538955") ;
+  font-size: 14px;
+}
+.p2{
+background-image:url("https://as1.ftcdn.net/jpg/01/63/40/40/1000_F_163404016_AGGwP80GLnWP7DMLVuNwMQa5rUlvmu3m.jpg") ;
+  font-size: 14px;
+}
+.p3{
+background-image:url("https://c4.wallpaperflare.com/wallpaper/21/589/228/adventure-time-lemongrab-wallpaper-preview.jpg") ;
+  font-size: 14px;
+}
+.p4{
+background-image:url("https://4kwallpapers.com/images/walls/thumbs_2t/10608.png") ;
+  font-size: 14px;
+}
+.p5{
+background-image:url("https://www.shutterstock.com/shutterstock/videos/3932414705/thumb/1.jpg?ip=x480") ;
+  font-size: 14px;
+}
+.p6{
+background-image:url("https://media.istockphoto.com/id/1372764637/photo/coding-language-development-icon-on-yellow-background-software-development-concept.jpg?s=612x612&w=0&k=20&c=4MFaQsY7Uc2BFJz63LNGMWeJ0l6Eq6r0WWD0aZB1Rqc=") ;
+  font-size: 14px;
+}
+
+.portfolio-card h3{
+    padding:0px 14px 14px ;
+    color: rgb(25, 0, 254);
+    font-size: 30px;
+}
+.portfolio-card:hover{
+    cursor: pointer;
+    
+}
+.portfolio-overlay{
+    position: absolute;
+    inset: 0;
+    background-color: #00000088;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    padding-top: 50px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 20px;
+    z-index: 3;
+}
+.portfolio-overlay a{
+    font-size: 32px;
+    color: #ffe369;
+    text-decoration: none;
+}
+.portfolio-card:hover .portfolio-overlay{
+    display: inline;
+    cursor: pointer;
+}
+.portfolio-img::before{
+    content:pointer ;
+    position: absolute;
+    inset: 0;
+background-image: inherit;
+background-size: over;
+filter: blur("0");    
+}
+.portfolio-img h3,
+.portfolio-img span{
+    position: relative;
+    z-index: 2;
+}
+.portfolio-card:hover .portfolio-img::before{
+    filter: blur("50px");
+}
+
+span{
+    padding:20px 14px 14px ;
+    color: rgb(255, 4, 4);
+    font-size: 30px;
+}
